@@ -4,7 +4,7 @@ For iteration#2 following features are implemented:
  **Team Member: Heena Kashyap**
  **Points: 10**
 
-**## Use Case #1**
+ **Use Case #1**
 
 Use case: Transit Schedule 
 Primary actor: User 
@@ -19,7 +19,7 @@ Exceptions:
 The route name entered was incorrect: User enters in a proper route.
 Frequency of user: Daily Channel to actor: Transit Schedule Page
 
-**## Use Case #2 **
+**Use Case #2**
 Use case: Search for routes 
 Primary actor: User 
 Goal in context: View various transit routes by different categories. 
