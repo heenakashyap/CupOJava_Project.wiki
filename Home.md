@@ -1,6 +1,5 @@
 Welcome to the CupOJava_Project wiki!
 
 See the iterations for our payment system project:
-* Iteration#1
-* Iteration#2
-* Iteration#3
+* [Iteration#1](https://github.com/heenakashyap/CupOJava_Project/wiki/Iteration%231)
+* 
