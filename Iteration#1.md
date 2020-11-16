@@ -1,14 +1,14 @@
 For iteration one of our project we distributed the points for each person (ten in total) as followed for the features we implemented:
 
-Feature: Login
-Team Member: Adam McCallum
-Points: 4
+**Feature: Login**
+**Team Member: Adam McCallum**
+**Points: 4**
 
-Feature: Registration
-Team Member: Heena Kashyap
-Points: 6
+**Feature: Registration**
+**Team Member: Heena Kashyap**
+**Points: 6**
 
-Use Case #1
+**## Use Case #1**
 Use case: Login
 Primary actor: Transit User
 Actor goal: The goal of the actor is to log into their account.
@@ -26,7 +26,7 @@ Extensions:
 Frequency of user: Daily
 Channel to actor: Login page
 
-Use Case #2
+**## Use Case #2**
 Use case: Registration
 Primary actor: Transit User
 Actor goal: Create a new account with valid information.
