@@ -1,8 +1,8 @@
 For iteration#2 following features are implemented:
 
-## Feature: Transit Schedule 
-## Team Member: Heena Kashyap 
-## Points: 10
+ **## Feature: Transit Schedule **
+**##  Team Member: Heena Kashyap **
+**##  Points: 10**
 
 **## Use Case #1**
 
