@@ -1,4 +1,4 @@
-For iteration#2 following features are implemented:
+For iteration#3 following features are implemented:
 
 Feature: Transit Schedule Team Member: Heena Kashyap Points: 10
 
